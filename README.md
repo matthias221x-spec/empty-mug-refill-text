@@ -12,3 +12,5 @@ Mug validation checks the 159 character ceiling and required fragments.
 Mug readback verification asserts the written file matches the text exactly.
 Mug usage: python3 main.py with MAKEFUN_OUTPUT_DIR set to a writable folder.
 The live badges above track this mug entry's bounty, rank, and reward.
+
+Entry line is printed by main.py.
